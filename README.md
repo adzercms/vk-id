@@ -1,5 +1,5 @@
 # adzercms/vk-id
 
-Sign-in with VK ID linked to the account
+Sign-in with VK ID and linking it to an existing account
 
 Read-only package repository: changes go to the monorepository https://github.com/adzercms/adzercms.
